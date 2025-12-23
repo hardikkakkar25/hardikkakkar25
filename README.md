@@ -4,7 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hardik-kakkar)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/hardikkakkar25)
-[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://hardikkakkar.dev)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://hardik-kakkar.netlify.app/)
 
 ---
 
@@ -49,12 +49,6 @@ I'm a passionate Full-Stack Developer specializing in building modern, scalable 
 - 🚀 Implementing real-time features with WebSockets
 - 🌐 Integrating third-party APIs (Amazon, Shopify, etc.)
 - 📚 Exploring advanced patterns in system design
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hardikkakkar25&show_icons=true&theme=dark&bg_color=1a1b27&text_color=ffffff&title_color=58a6ff&icon_color=58a6ff)
 
 ---
 
